@@ -7,7 +7,7 @@ from scorebook import persistence
 
 st.set_page_config(page_title="Cricket Scorebook", layout="wide")
 
-st.title("Cricket Scorebook — Streamlit")
+st.title("Cricket Scorebook — By Tush")
 
 # Initialize session state for active match
 if "match" not in st.session_state:
@@ -295,3 +295,4 @@ with col2:
                     file_name=f"{inn.team_name}_innings.json",
                     mime="application/json"
                 )
+
